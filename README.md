@@ -1,21 +1,122 @@
 <h1 align="center">Hi 👋, I'm Pragati Gomare</h1>
-<h3 align="center">A passionate Software Developer from India</h3>
-<img align="right" alt="coding" width="400" src="https://camo.githubusercontent.com/88adc7c88c9d3dba7479020846ed35d13410e3707c7f149e1c6140cc6beaef9a/68747470733a2f2f70687973696373677572756b756c2e66696c65732e776f726470726573732e636f6d2f323031392f30322f6368617261637465722d312e676966">
+<h3 align="center">Full-Stack & Backend Developer · AI/ML Enthusiast · Pune, India 🇮🇳</h3>
 
-- 📫 How to reach me **pragatigomare2005@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="linkedin.com/in/pragati-gomare-3502ab239" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin.com/in/pragati-gomare-3502ab239" height="30" width="40" /></a>
-<a href="https://instagram.com/https://www.instagram.com/pragatii._.14" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/pragatii._.14" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/pragati-gomare-3502ab239"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:pragatigomare2005@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Pragatitech14&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views"/>
 </p>
 
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/></a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="35" height="35"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
-<br>
-<br>
+## 👩‍💻 About Me
 
-<p><center><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Pragatitech14&" alt="Pragatitech14"  /></center></p>
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=Pragatitech14&show_icons=true&locale=en" alt="Pragatitech14" /></p>
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=Pragatitech14&show_icons=true&locale=en&layout=compact" alt="Pragatitech14"  /></p>
+- 🎓 Final-year **B.Tech** student in **Electronics & Telecommunication Engineering** at **Vishwakarma Institute of Information Technology (VIIT), Pune** — CGPA **8.56 / 10** (2024 – 2027)
+- 📘 Previously completed a **Diploma in Computer Engineering** from **Government Polytechnic Pune** (85.9%)
+- 💼 Worked as a **Full Stack Java Developer Intern** at **Virtusky IT Pvt Ltd**
+- 🛠️ I build **full-stack web applications**, **REST backends**, **data pipelines**, and **AI-powered systems** (computer vision + LLMs)
+- 🔎 Currently looking for **Software Engineering roles and internships** (backend / full-stack)
+
+---
+
+## 🧰 Tech Stack
+
+### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=java,py,cpp,c,js&perline=10" alt="languages"/>
+</p>
+
+`Java (Core, OOPs, Multithreading, Exception Handling)` · `Python` · `C++` · `C` · `JavaScript` · `SQL`
+
+### Frameworks & Web
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,nodejs,express,react,angular,flask,html,css,tailwind,bootstrap&perline=10" alt="frameworks"/>
+</p>
+
+`Spring Boot` · `Spring MVC` · `Node.js` · `Express.js` · `React.js` · `Angular` · `Flask` · `REST APIs` · `JWT Authentication`
+
+### Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&perline=10" alt="databases"/>
+</p>
+
+`PostgreSQL` · `MySQL` · `MongoDB` · `JDBC`
+
+### AI / ML & Data
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv,pandas,numpy&perline=10" alt="ai-ml"/>
+</p>
+
+`LLMs` · `RAG` · `Prompt Engineering` · `Embeddings` · `Vector Databases (ChromaDB, FAISS, pgvector)` · `YOLOv8` · `OpenCV` · `Scikit-learn` · `Pandas` · `NumPy` · `Matplotlib`
+
+### Cloud & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,git,github,githubactions,linux,idea,pycharm,vscode,figma&perline=10" alt="tools"/>
+</p>
+
+`AWS (EC2, S3, RDS, Lambda, IAM)` · `Git & GitHub` · `GitHub Actions` · `Linux` · `JUnit` · `Jira` · `IntelliJ IDEA` · `PyCharm` · `VS Code` · `Figma`
+
+### AI-Assisted Development
+`Claude Code` · `GitHub Copilot` · `OpenAI Codex`
+
+---
+
+## 🚀 Featured Projects
+
+### 🦺 Smart Construction Safety Management System
+**Python · YOLOv8 · OpenCV · React.js · Tailwind CSS · AWS**
+- Real-time **PPE detection** on live webcam feeds, flagging missing helmets, safety jackets, and masks
+- **LLM-based chatbot** (prompt engineering) that answers site-safety queries
+- React.js **virtual safety training portal**, deployed on AWS
+
+### 🏥 Digital India: E-Health Card
+**JavaScript · React.js · Node.js · Express.js · MySQL · Python · REST APIs · AWS**
+- Full-stack healthcare platform to securely store, manage, and retrieve patient medical records
+- Backend services with **JWT-based authentication** and patient data management
+- Integrated a **Python-based AI disease-prediction module** for intelligent health-risk assessment
+
+### 📊 Retail ETL & Analytics Pipeline
+**Python · PostgreSQL · Pandas · Matplotlib**
+- ETL pipeline that cleans and transforms a **10K-row retail dataset** into a PostgreSQL **star schema** (1 fact + 4 dimension tables)
+- Business questions turned into analytical SQL using **RANK, LAG, and subqueries**
+- Data-quality checks (row-count reconciliation, referential integrity) and Matplotlib visualizations
+
+---
+
+## 🏆 Honors & Awards
+
+| Year | Achievement |
+|------|-------------|
+| Nov 2025 | 🥇 **Best Project Award** — ALUCAST Conference |
+| Mar 2025 | 🏅 **National Hackathon Finalist** — AlphaByte 2.0 |
+| Oct 2024 | 🌌 **Local Award** — NASA International Space Apps Challenge, Surat |
+| Sep 2024 | 🥉 **Second Runner-up** — Vortexa Hackathon |
+
+---
+
+## 📜 Certifications
+
+- **IBM Full Stack Developer**
+- **HackerRank Java**
+
+---
+
+## 📈 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Pragatitech14&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pragatitech14&layout=compact&hide_border=true" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Pragatitech14&hide_border=true" alt="GitHub streak"/>
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always happy to talk about backend engineering, AI-powered products, or opportunities.
+📫 **pragatigomare2005@gmail.com** · 💼 [LinkedIn](https://www.linkedin.com/in/pragati-gomare-3502ab239)
+
+<p align="center"><i>⭐ If you like my work, feel free to star a repo!</i></p>
