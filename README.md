@@ -101,17 +101,17 @@
 
 ---
 
-## 📈 GitHub Stats
+## 📈 GitHub Streak
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Pragatitech14&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pragatitech14&layout=compact&hide_border=true" alt="Top languages"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Pragatitech14&theme=github-dark&hide_border=true&background=00000000">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Pragatitech14&theme=default&hide_border=true">
+    <img src="https://streak-stats.demolab.com/?user=Pragatitech14&theme=github-dark&hide_border=true" alt="GitHub streak"/>
+  </picture>
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Pragatitech14&hide_border=true" alt="GitHub streak"/>
-</p>
-
+---
 ---
 
 ## 🤝 Let's Connect
